@@ -1,0 +1,6 @@
+.profile {
+    display: flex;
+    flex-direction: row;
+    width: 880px;
+    height: 120px;
+}
